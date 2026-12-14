@@ -195,6 +195,8 @@ figcaption{position:absolute;left:14px;bottom:14px;right:14px;width:fit-content;
 /* ---------- FAQ ---------- */
 .faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
 .faq h2{position:sticky;top:100px}
+.contatti{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;padding-top:32px;border-top:1px solid rgba(250,247,242,.14);scroll-margin-top:100px}
+.contatti h3{font-size:clamp(28px,3vw,40px);margin-bottom:10px}
 .qa{border-bottom:1px solid rgba(250,247,242,.14)}
 .qa button{display:flex;justify-content:space-between;gap:20px;align-items:center;width:100%;text-align:left;padding:26px 0;font:700 clamp(18px,1.8vw,26px)/1.2 var(--display);letter-spacing:-.02em}
 .qa button::after{content:"+";flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:1px solid rgba(250,247,242,.24);font:400 22px/1 var(--body);transition:transform .35s,background .3s,color .3s}
@@ -283,6 +285,7 @@ dialog h3{margin-bottom:12px}
       <a href="#collezione">Le miniature</a>
       <a href="#set">La box componibile</a>
       <a href="#domande">FAQ</a>
+      <a href="#contatti">Contatti</a>
       <a href="#fine">Il manifesto</a>
     </nav>
   </div>
@@ -470,6 +473,13 @@ dialog h3{margin-bottom:12px}
     <div class="qa"><h3><button aria-expanded="false">È sicuro a contatto con gli alimenti e facile da pulire?</button></h3><div class="ans"><div><p>Sì, è realizzato con materiali sicuri per uso alimentare PLA stampante 3D. Quando finisci un sacchetto, lo sganci, lo sciacqui velocemente e lo sposti subito su una nuova confezione.</p></div></div></div>
     <div class="qa"><h3><button aria-expanded="false">Posso scegliere quali miniature inserire nel mio set?</button></h3><div class="ans"><div><p>Certo. Ogni CLIPLOCK nasce per essere combinato e collezionato: puoi partire dai soggetti che usi ogni giorno in cucina e aggiungere nuove miniature nel tempo per rendere l'intero cassetto coordinato e leggibile a colpo d'occhio.</p></div></div></div>
   </div>
+  <div class="contatti" id="contatti">
+    <div>
+      <h3>Contatti ufficiali</h3>
+      <p class="lead">Per domande e novità, ci trovi su Instagram.</p>
+    </div>
+    <a class="btn btn-2" href="https://www.instagram.com/progetto.cliplock/" target="_blank" rel="noopener">@progetto.cliplock</a>
+  </div>
 </section>
 
 <!-- ============ MANIFESTO ============ -->
@@ -497,13 +507,14 @@ dialog h3{margin-bottom:12px}
 <footer>
   <div class="icona" role="img" aria-label="Logo CLIPLOCK"></div>
   <p>Sigilla, versa, conserva.</p>
+  <a href="https://www.instagram.com/progetto.cliplock/" target="_blank" rel="noopener">Instagram @progetto.cliplock</a>
   <a href="#hero">Torna in cima</a>
 </footer>
 
 <dialog id="dlg">
   <h3>Gli ordini non sono ancora aperti.</h3>
   <p class="lead" id="dlgText"></p>
-  <div class="ctas"><button class="btn btn-1" onclick="document.getElementById('dlg').close()">Ho capito</button></div>
+  <div class="ctas"><button class="btn btn-1" onclick="document.getElementById('dlg').close()">Ho capito</button><a class="btn btn-2" href="https://www.instagram.com/progetto.cliplock/" target="_blank" rel="noopener">Seguici su Instagram</a></div>
 </dialog>
 
 <script>
