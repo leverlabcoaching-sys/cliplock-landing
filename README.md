@@ -1,0 +1,32 @@
+# CLIPLOCK, landing page
+
+Non leggi. Vedi. Sito statico senza build: apri `index.html`.
+
+## Palette
+`#140E0B` espresso · `#FAF7F2` carta · `#C4996C` kraft · `#EEC35B` pasta · `#F3A9AC` fiore · `#A6C8EE` sapone
+(le altre tinte sono in `:root`, in cima a `index.html`)
+
+## Font
+Inter Tight (titoli) e Inter (testi), file locali in `fonts/`, licenza SIL OFL.
+
+## Foto (`img/`)
+| File | Foto di origine |
+|---|---|
+| IMG_HERO_CLIPLOCK | composizione "Sigilla · Versa · Conserva", clip con fiore |
+| IMG_PASTA | griglia dei 10 sacchetti, solo molletta |
+| IMG_PASTA_SACCHETTO | griglia dei 10 sacchetti, con sacchetto (sezione "come funziona") |
+| IMG_CAFFE | box componibile (ritaglio) |
+| IMG_PRETZEL, IMG_CROCCHETTE_GATTO | composizione |
+| IMG_PIZZA, IMG_ZUCCHERO, IMG_CARAMELLE, IMG_DETERSIVO | foto dedicate su fondo bianco, solo molletta |
+| IMG_VERSARE | lavanderia |
+| IMG_PASTA_TAVOLA | piatto di fusilli |
+| IMG_CHIUDE_SERRA | terriccio in serra |
+| IMG_BOX | box componibile |
+| IMG_CIOTOLE | sacchetti per gatto e cane |
+| IMG_MINI_* | teste delle miniature, per cassetto e tasselli |
+| IMG_LOGO_* | logo |
+
+Per sostituire una foto basta salvare il nuovo file con lo stesso nome.
+
+## Negozio
+In `index.html` imposta `SHOP_URL` con il link del negozio. Finché è vuoto, "Ordina" mostra un avviso.
