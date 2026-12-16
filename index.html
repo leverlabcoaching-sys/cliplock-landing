@@ -130,13 +130,10 @@ h3{font-size:clamp(24px,2.4vw,36px);letter-spacing:-.03em;line-height:1.08}
 .switch{display:inline-flex;padding:4px;border-radius:999px;background:var(--cacao);margin-bottom:16px}
 .switch button{min-height:40px;padding:0 18px;border-radius:999px;font-size:14px;font-weight:600;color:var(--latte);transition:.3s}
 .switch button[aria-pressed="true"]{background:var(--carta);color:var(--espresso)}
-.drawer{display:grid;grid-template-columns:repeat(7,1fr);gap:clamp(8px,1.2vw,18px);padding:clamp(14px,2.2vw,32px);border-radius:28px;background:repeating-linear-gradient(92deg,rgba(255,255,255,.025) 0 2px,transparent 2px 13px),linear-gradient(#4a3325,#35241a);box-shadow:inset 0 14px 40px rgba(0,0,0,.6),0 30px 60px -30px #000;border:10px solid #5d412e}
-.bag{position:relative;aspect-ratio:3/4.3;border-radius:7px;background:linear-gradient(90deg,rgba(0,0,0,.14),transparent 14% 86%,rgba(0,0,0,.14)),linear-gradient(#b88c60,#cfa679 24%,#c4996c);box-shadow:0 10px 16px -6px rgba(0,0,0,.65)}
-.bag::before{content:"";position:absolute;left:8%;right:8%;top:47%;height:1px;background:rgba(70,40,20,.28);box-shadow:0 14px 0 rgba(255,255,255,.12)}
-.bag .clip{position:absolute;left:-3%;right:-3%;top:44%;height:11%;border-radius:999px;background:var(--c);box-shadow:0 6px 8px -3px rgba(0,0,0,.5),inset 0 2px 1px rgba(255,255,255,.35)}
-.bag .head{position:absolute;left:50%;top:49%;width:82%;aspect-ratio:1;translate:-50% -68%;object-fit:contain;filter:drop-shadow(0 6px 5px rgba(0,0,0,.45))}
-.bag .clip,.bag .head{opacity:0;scale:.5;transition:opacity .35s,scale .5s cubic-bezier(.3,1.6,.4,1);transition-delay:var(--d)}
-.drawer.on .bag .clip,.drawer.on .bag .head{opacity:1;scale:1}
+.drawer{position:relative;aspect-ratio:1.52;border-radius:28px;overflow:hidden;background:var(--cacao);box-shadow:0 30px 60px -30px #000}
+.drawer img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .7s ease}
+.drawer .con{opacity:0}
+.drawer.on .con{opacity:1}
 .drawer-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-top:34px}
 .drawer-foot .ctas{margin:0}.drawer-foot .support{margin:0}
 
@@ -243,7 +240,7 @@ dialog h3{margin-bottom:12px}
   .callout::after{width:14px}
   .btn{min-height:44px;padding:0 18px;font-size:14px}
   .cassetto-head,.coll,.box,.faq,.uso,.panel{grid-template-columns:1fr}
-  .drawer{grid-template-columns:repeat(4,1fr);border-width:6px;border-radius:18px}
+  .drawer{border-radius:18px}
   .bag:nth-child(n+13){display:none}
   .panel{align-content:center;gap:24px;padding-top:70px;padding-bottom:24px}
   .panel h2{font-size:19vw;margin-bottom:12px}
@@ -338,7 +335,11 @@ dialog h3{margin-bottom:12px}
     </div>
   </div>
   <!-- Vista dall'alto: le teste sono ritagli delle tue foto (IMG_MINI_*) -->
-  <div class="drawer" id="drawer" role="img" aria-label="Cassetto con sacchetti kraft visti dall'alto"></div>
+  <div class="drawer" id="drawer">
+    <!-- IMG_CASSETTO_SENZA: cassetto con sacchetti kraft tutti uguali. IMG_CASSETTO_CON: stesso cassetto con i CLIPLOCK -->
+    <img class="senza" src="img/IMG_CASSETTO_SENZA.jpg" alt="Cassetto con dodici sacchetti kraft tutti uguali, visti dall'alto">
+    <img class="con" src="img/IMG_CASSETTO_CON.jpg" alt="Lo stesso cassetto con un CLIPLOCK su ogni sacchetto: si riconosce subito cosa c'è dentro" loading="lazy">
+  </div>
   <div class="drawer-foot">
     <div class="ctas">
       <a class="btn btn-1" href="#collezione">Metti ordine nel cassetto</a>
@@ -500,7 +501,7 @@ dialog h3{margin-bottom:12px}
     <button class="btn btn-1" data-order>Ordina CLIPLOCK</button>
     <a class="btn btn-2" href="#set">Scopri i set risparmio</a>
   </div>
-  <p class="support">Chiude, versa, arreda. Pensato per durare.</p>
+  <p class="support">Chiudi, svita, versa. Pensato per durare.</p>
 </section>
 </main>
 
@@ -629,12 +630,6 @@ addEventListener("keydown", e => { if (e.key === "Escape" && !menu.hidden){ open
 
 /* ---------- Cassetto ---------- */
 const drawer = $("#drawer");
-[0,3,6,1,4,2,5, 2,5,0,4,6,1,3].forEach((k,i) => {
-  const p = P[k], d = document.createElement("div");
-  d.className = "bag"; d.style.setProperty("--c", p.c); d.style.setProperty("--d", (i*45)+"ms");
-  d.innerHTML = `<span class="clip"></span>` + (p.mini ? `<img class="head" src="${miniSrc(p)}" alt="">` : `<span class="head">${candy("#F3A9AC")}</span>`);
-  drawer.append(d);
-});
 let touched = false;
 function view(on){
   drawer.classList.toggle("on", on);

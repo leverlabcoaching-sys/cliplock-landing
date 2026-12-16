@@ -23,6 +23,7 @@ Inter Tight (titoli) e Inter (testi), file locali in `fonts/`, licenza SIL OFL.
 | IMG_CHIUDE_SERRA | terriccio in serra |
 | IMG_BOX | box componibile |
 | IMG_CIOTOLE | sacchetti per gatto e cane |
+| IMG_CASSETTO_SENZA, IMG_CASSETTO_CON | cassetto con i sacchetti, senza e con CLIPLOCK |
 | IMG_MINI_* | teste delle miniature, per cassetto e tasselli |
 | IMG_LOGO_* | logo |
 
