@@ -81,10 +81,16 @@ h3{font-size:clamp(24px,2.4vw,36px);letter-spacing:-.03em;line-height:1.08}
 .menu-btn[aria-expanded="true"] span{background:transparent}
 .menu-btn[aria-expanded="true"] span::before{transform:rotate(45deg)}
 .menu-btn[aria-expanded="true"] span::after{transform:rotate(-45deg)}
-.menu{position:absolute;top:calc(100% + 10px);right:0;width:min(280px,calc(100vw - 40px));max-height:calc(100svh - 90px);overflow:auto;padding:8px;border-radius:18px;background:var(--cacao);border:1px solid rgba(250,247,242,.14);box-shadow:0 24px 50px -16px #000;animation:drop .28s cubic-bezier(.2,.8,.2,1)}
+.menu{position:absolute;top:calc(100% + 10px);right:0;width:min(310px,calc(100vw - 40px));max-height:calc(100svh - 90px);overflow:auto;padding:6px;border-radius:18px;background:var(--cacao);border:1px solid rgba(250,247,242,.14);box-shadow:0 24px 50px -16px #000;animation:drop .28s cubic-bezier(.2,.8,.2,1)}
 .menu[hidden]{display:none}
-.menu a{display:block;padding:12px 14px;border-radius:11px;font-size:15px}
-.menu a:hover{background:rgba(250,247,242,.08);color:var(--accent)}
+.menu a{position:relative;display:grid;gap:3px;padding:15px 16px 15px 24px;border-radius:12px}
+.menu a+a{margin-top:7px}
+.menu a::before{content:"";position:absolute;left:8px;top:14px;bottom:14px;width:4px;border-radius:4px;background:var(--c)}
+.menu a:not(:first-child)::after{content:"";position:absolute;left:14px;right:14px;top:-4px;height:1px;background:rgba(250,247,242,.14)}
+.menu .t{font:800 26px/1 var(--display);letter-spacing:-.035em}
+.menu small{font-size:13px;line-height:1.35;color:var(--latte)}
+.menu a:hover,.menu a:focus-visible{background:color-mix(in srgb,var(--c) 16%,transparent)}
+.menu a:hover .t,.menu a:focus-visible .t{color:var(--c)}
 @keyframes drop{from{opacity:0;transform:translateY(-8px) scale(.97)}}
 
 /* ---------- Palco fisso (hero e funzioni) ---------- */
@@ -138,7 +144,7 @@ h3{font-size:clamp(24px,2.4vw,36px);letter-spacing:-.03em;line-height:1.08}
 .drawer-foot .ctas{margin:0}.drawer-foot .support{margin:0}
 
 /* ---------- Scene d'uso ---------- */
-.uso{display:grid;grid-template-columns:1.9fr 1fr;gap:18px;padding:40px var(--pad) 0}
+.uso{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:40px var(--pad) 0}
 .uso figure{position:relative;border-radius:24px;overflow:hidden;background:var(--cacao)}
 .uso img{width:100%;height:100%;object-fit:cover;aspect-ratio:var(--ar);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
 .uso figure:hover img{transform:scale(1.04)}
@@ -196,6 +202,9 @@ figcaption{position:absolute;left:14px;bottom:14px;right:14px;width:fit-content;
 .tm:hover img{transform:translateY(-4px)}
 .tm h3{margin-top:16px;font-size:clamp(24px,2.2vw,32px)}
 .tm p{margin-top:6px;color:var(--c);font-weight:600;font-size:15px;line-height:1.3}
+.tm .desc{margin-top:12px;color:var(--carta);font-weight:400;font-size:15px;line-height:1.5}
+.tm .tag{margin-top:10px;color:var(--latte);font-weight:400;font-size:14px;line-height:1.45}
+.motto{margin-top:18px;font:700 clamp(20px,1.9vw,26px)/1.2 var(--display);letter-spacing:-.025em;color:var(--carta)}
 .faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
 .faq h2{position:sticky;top:100px}
 .contatti{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;padding-top:32px;border-top:1px solid rgba(250,247,242,.14);scroll-margin-top:100px}
@@ -283,16 +292,12 @@ dialog h3{margin-bottom:12px}
     <button class="btn btn-1" data-order>Ordina CLIPLOCK</button>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Menu delle sezioni"><span></span></button>
     <nav class="menu" id="menu" aria-label="Sezioni" hidden>
-      <a href="#hero">Inizio</a>
-      <a href="#cassetto">Il cassetto</a>
-      <a href="#come">Come funziona</a>
-      <a href="#pilastri">Chiude. Ordina. Racconta.</a>
-      <a href="#collezione">Le miniature</a>
-      <a href="#set">La box componibile</a>
-      <a href="#chisiamo">Chi siamo</a>
-      <a href="#domande">FAQ</a>
-      <a href="#contatti">Contatti</a>
-      <a href="#fine">Il manifesto</a>
+      <a href="#hero" style="--c:var(--fiore)"><span class="t">What</span><small>L'idea e il cassetto in ordine</small></a>
+      <a href="#come" style="--c:var(--sapone)"><span class="t">How</span><small>Come funziona: chiude, ordina, racconta</small></a>
+      <a href="#chisiamo" style="--c:var(--pasta)"><span class="t">Who</span><small>Il team di CLIPLOCK</small></a>
+      <a href="#collezione" style="--c:var(--peperoncino)"><span class="t">Ordina</span><small>Le miniature e la box componibile</small></a>
+      <a href="#domande" style="--c:var(--salvia)"><span class="t">FAQ</span><small>Le risposte ai dubbi più comuni</small></a>
+      <a href="#contatti" style="--c:var(--kraft)"><span class="t">Contatti</span><small>Instagram @progetto.cliplock</small></a>
     </nav>
   </div>
 </header>
@@ -371,10 +376,6 @@ dialog h3{margin-bottom:12px}
       <span class="callout left" style="left:77%;top:18%;--i:1"><span>Leva di chiusura</span></span>
       <span class="callout" style="left:63%;top:30%;--i:2"><span>Sacco sigillato</span></span>
     </div>
-    <div class="scene l">
-      <h2 class="smear">Chiude. Niente aria.</h2>
-      <p class="lead">La chiusura ermetica tiene il contenuto fresco e il sacchetto ben sigillato, in piedi.</p>
-    </div>
     <div class="scene r">
       <div class="num smear"><span id="mm">1</span><small>mm</small></div>
       <h3 class="smear">Lo spessore del sacchetto a cui si adatta: da 1 a 15 mm.</h3>
@@ -393,9 +394,9 @@ dialog h3{margin-bottom:12px}
 </section>
 
 <div class="uso">
-  <figure style="--ar:1776/1168">
-    <!-- IMG_VERSARE: foto lavanderia, signora che versa il detersivo -->
-    <img src="img/IMG_VERSARE.jpg" alt="Detersivo in polvere versato dal tappo di un CLIPLOCK azzurro in lavanderia" loading="lazy" data-slot="IMG_VERSARE">
+  <figure style="--ar:4/5">
+    <!-- IMG_VERSARE: foto lavanderia, la signora che versa il detersivo dal tappo -->
+    <img src="img/IMG_VERSARE.jpg" alt="Una donna versa il detersivo in polvere dal tappo di un CLIPLOCK azzurro nella vaschetta della lavatrice" loading="lazy" data-slot="IMG_VERSARE">
     <figcaption>Anche in lavanderia: dosi dal tappo.</figcaption>
   </figure>
   <figure style="--ar:4/5">
@@ -413,8 +414,8 @@ dialog h3{margin-bottom:12px}
       <p class="lead">Sigilla il sacchetto in modo ermetico, lo tiene fresco e in piedi, evita che prenda aria o si rovesci in borsa e in dispensa. E versi in modo ordinato, senza sprechi.</p>
     </div>
     <figure style="--ar:4/5;--w:460px">
-      <!-- IMG_CHIUDE_SERRA: clip con fiore rosa sul sacco di terriccio, in serra -->
-      <img src="img/IMG_CHIUDE_SERRA.jpg" alt="Sacco di terriccio chiuso in piedi con CLIPLOCK a fiore, accanto a un vaso" loading="lazy" data-slot="IMG_CHIUDE_SERRA">
+      <!-- IMG_CHIUDE_CAFFE: sacchetto di caffè chiuso in piedi con la clip a chicco, al banco del bar -->
+      <img src="img/IMG_CHIUDE_CAFFE.jpg" alt="Sacchetto di caffè chiuso in piedi con CLIPLOCK a chicco, al banco di un bar" loading="lazy" data-slot="IMG_CHIUDE_CAFFE">
     </figure>
   </article>
   <article class="panel" style="--p:var(--pasta)" data-accent="var(--pasta)">
@@ -423,8 +424,8 @@ dialog h3{margin-bottom:12px}
       <p class="lead">Il cassetto si mette in fila: tutto allineato, bello da vedere, leggibile dall'alto.</p>
     </div>
     <figure style="--ar:3/2;--w:640px">
-      <!-- IMG_BOX: foto CLIPLOCK Box componibile con tre clip nel cassettino -->
-      <img src="img/IMG_BOX.jpg" alt="Tre CLIPLOCK allineati nella box componibile: caffè, pizza e cane" loading="lazy" data-slot="IMG_BOX">
+      <!-- IMG_CASSETTO_CON: il cassetto in ordine, con un CLIPLOCK su ogni sacchetto -->
+      <img src="img/IMG_CASSETTO_CON.jpg" alt="Un cassetto con dodici sacchetti in fila, ciascuno con il suo CLIPLOCK" loading="lazy" data-slot="IMG_CASSETTO_CON">
     </figure>
   </article>
   <article class="panel" style="--p:var(--fiore)" data-accent="var(--fiore)">
@@ -437,6 +438,51 @@ dialog h3{margin-bottom:12px}
       <img src="img/IMG_CIOTOLE.jpg" alt="Due sacchetti di crocchette con le miniature di un gatto e di un cane, davanti a due ciotole" loading="lazy" data-slot="IMG_CIOTOLE">
     </figure>
   </article>
+</section>
+
+<!-- ============ CHI SIAMO ============ -->
+<section class="wrap team" id="chisiamo" data-accent="var(--fiore)">
+  <div class="team-head">
+    <h2 class="smear">Chi siamo</h2>
+    <div>
+      <p class="lead">Il team dietro CLIPLOCK: ognuna con il suo tappo e il suo colore.</p>
+      <p class="motto">Dietro ogni pacco chiuso bene, c'è una squadra che non molla mai.</p>
+    </div>
+  </div>
+  <div class="team-grid">
+    <article class="tm" style="--c:var(--sapone)">
+      <!-- IMG_TEAM_GLORIA: ritratto di Gloria sul suo CLIPLOCK -->
+      <img src="img/IMG_TEAM_GLORIA.webp" alt="Gloria, la graphic designer, con un CLIPLOCK azzurro" loading="lazy" width="760" height="1013">
+      <h3>Gloria</h3>
+      <p>Graphic Designer</p>
+      <p class="desc">Colori, grafiche, packaging... se CLIPLOCK vi sembra così carino, è colpa sua.</p>
+      <p class="tag">La nostra azzurra, precisissima.</p>
+    </article>
+    <article class="tm" style="--c:var(--fiore)">
+      <!-- IMG_TEAM_GRETA: ritratto di Greta sul suo CLIPLOCK -->
+      <img src="img/IMG_TEAM_GRETA.webp" alt="Greta, social media manager e content creator, con un CLIPLOCK rosa" loading="lazy" width="760" height="1013">
+      <h3>Greta</h3>
+      <p>Social Media Manager &amp; Content Creator</p>
+      <p class="desc">Se vedi un reel, una caption o una storia di CLIPLOCK, c'è lei dietro.</p>
+      <p class="tag">La nostra rosa, sempre con il telefono in mano.</p>
+    </article>
+    <article class="tm" style="--c:var(--salvia)">
+      <!-- IMG_TEAM_ALICE: ritratto di Alice sul suo CLIPLOCK -->
+      <img src="img/IMG_TEAM_ALICE.webp" alt="Alice, product manager, con un CLIPLOCK verde salvia" loading="lazy" width="760" height="1013">
+      <h3>Alice</h3>
+      <p>Product Manager</p>
+      <p class="desc">Organizza, testa, sistema, migliora. Se CLIPLOCK chiude così bene, è grazie a lei.</p>
+      <p class="tag">La nostra salvia, sempre con mille idee.</p>
+    </article>
+    <article class="tm" style="--c:var(--pasta)">
+      <!-- IMG_TEAM_LUCREZIA: ritratto di Lucrezia sul suo CLIPLOCK -->
+      <img src="img/IMG_TEAM_LUCREZIA.webp" alt="Lucrezia, data analyst, con un CLIPLOCK giallo" loading="lazy" width="760" height="1013">
+      <h3>Lucrezia</h3>
+      <p>Data Analyst</p>
+      <p class="desc">Analizza, capisce cosa vi piace e ci dice dove migliorare.</p>
+      <p class="tag">La nostra gialla, con quattro occhi e la testa sempre sui dati.</p>
+    </article>
+  </div>
 </section>
 
 <!-- ============ COLLEZIONE ============ -->
@@ -474,40 +520,6 @@ dialog h3{margin-bottom:12px}
 </section>
 
 <!-- ============ FAQ ============ -->
-<!-- ============ CHI SIAMO ============ -->
-<section class="wrap team" id="chisiamo" data-accent="var(--fiore)">
-  <div class="team-head">
-    <h2 class="smear">Chi siamo</h2>
-    <p class="lead">Il team dietro CLIPLOCK: ognuna con il suo tappo e il suo colore.</p>
-  </div>
-  <div class="team-grid">
-    <article class="tm" style="--c:var(--sapone)">
-      <!-- IMG_TEAM_GLORIA: ritratto di Gloria sul suo CLIPLOCK -->
-      <img src="img/IMG_TEAM_GLORIA.webp" alt="Gloria, la graphic designer, con un CLIPLOCK azzurro" loading="lazy" width="760" height="1013">
-      <h3>Gloria</h3>
-      <p>Graphic Designer</p>
-    </article>
-    <article class="tm" style="--c:var(--fiore)">
-      <!-- IMG_TEAM_GRETA: ritratto di Greta sul suo CLIPLOCK -->
-      <img src="img/IMG_TEAM_GRETA.webp" alt="Greta, social media manager e content creator, con un CLIPLOCK rosa" loading="lazy" width="760" height="1013">
-      <h3>Greta</h3>
-      <p>Social Media Manager &amp; Content Creator</p>
-    </article>
-    <article class="tm" style="--c:var(--salvia)">
-      <!-- IMG_TEAM_ALICE: ritratto di Alice sul suo CLIPLOCK -->
-      <img src="img/IMG_TEAM_ALICE.webp" alt="Alice, product manager, con un CLIPLOCK verde salvia" loading="lazy" width="760" height="1013">
-      <h3>Alice</h3>
-      <p>Product Manager</p>
-    </article>
-    <article class="tm" style="--c:var(--pasta)">
-      <!-- IMG_TEAM_LUCREZIA: ritratto di Lucrezia sul suo CLIPLOCK -->
-      <img src="img/IMG_TEAM_LUCREZIA.webp" alt="Lucrezia, data analyst, con un CLIPLOCK giallo" loading="lazy" width="760" height="1013">
-      <h3>Lucrezia</h3>
-      <p>Data Analyst</p>
-    </article>
-  </div>
-</section>
-
 <section class="wrap faq" id="domande" data-accent="var(--salvia)">
   <h2 class="smear">FAQ</h2>
   <div>
@@ -727,8 +739,8 @@ function frame(){
 
   /* funzione: 4 tempi */
   const q = progress(come)*4;              // 0..4
-  scenes.forEach((s,i) => {
-    const inn = i===0 ? 1 : rng(q,i-.12,i+.2), out = i===3 ? 0 : rng(q,i+.78,i+1.02);
+  scenes.forEach((s,n) => {
+    const i = n+1, inn = rng(q,i-.12,i+.2), out = i===3 ? 0 : rng(q,i+.78,i+1.02);
     show(s, inn*(1-out), (1-inn)*110 - out*110);
   });
   const k = [ // x (frazione di W), rotazione, scala

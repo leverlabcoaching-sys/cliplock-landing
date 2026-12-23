@@ -18,12 +18,12 @@ Inter Tight (titoli) e Inter (testi), file locali in `fonts/`, licenza SIL OFL.
 | IMG_CAFFE | box componibile (ritaglio) |
 | IMG_PRETZEL, IMG_CROCCHETTE_GATTO | composizione |
 | IMG_PIZZA, IMG_ZUCCHERO, IMG_CARAMELLE, IMG_DETERSIVO | foto dedicate su fondo bianco, solo molletta |
-| IMG_VERSARE | lavanderia |
+| IMG_VERSARE | lavanderia, la signora che versa il detersivo |
 | IMG_PASTA_TAVOLA | piatto di fusilli |
-| IMG_CHIUDE_SERRA | terriccio in serra |
+| IMG_CHIUDE_CAFFE | caffè chiuso in piedi (pilastro "Chiude") |
 | IMG_BOX | box componibile |
 | IMG_CIOTOLE | sacchetti per gatto e cane |
-| IMG_CASSETTO_SENZA, IMG_CASSETTO_CON | cassetto con i sacchetti, senza e con CLIPLOCK |
+| IMG_CASSETTO_SENZA, IMG_CASSETTO_CON | cassetto con i sacchetti, senza e con CLIPLOCK (anche pilastro "Ordina") |
 | IMG_TEAM_GLORIA, GRETA, ALICE, LUCREZIA | ritratti del team (sezione "Chi siamo") |
 | IMG_MINI_* | teste delle miniature, per cassetto e tasselli |
 | IMG_LOGO_* | logo |
