@@ -190,6 +190,12 @@ figcaption{position:absolute;left:14px;bottom:14px;right:14px;width:fit-content;
 .box img{width:100%;aspect-ratio:3/2;object-fit:cover}
 
 /* ---------- FAQ ---------- */
+.team-head{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.6vw,24px)}
+.tm img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:22px;background:var(--cacao);box-shadow:0 24px 40px -26px #000;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.tm:hover img{transform:translateY(-4px)}
+.tm h3{margin-top:16px;font-size:clamp(24px,2.2vw,32px)}
+.tm p{margin-top:6px;color:var(--c);font-weight:600;font-size:15px;line-height:1.3}
 .faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
 .faq h2{position:sticky;top:100px}
 .contatti{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;padding-top:32px;border-top:1px solid rgba(250,247,242,.14);scroll-margin-top:100px}
@@ -239,7 +245,9 @@ dialog h3{margin-bottom:12px}
   .callout{font-size:11px}
   .callout::after{width:14px}
   .btn{min-height:44px;padding:0 18px;font-size:14px}
-  .cassetto-head,.coll,.box,.faq,.uso,.panel{grid-template-columns:1fr}
+  .cassetto-head,.coll,.box,.faq,.uso,.panel,.team-head{grid-template-columns:1fr}
+  .team-head{gap:14px}
+  .team-grid{grid-template-columns:repeat(2,1fr)}
   .drawer{border-radius:18px}
   .bag:nth-child(n+13){display:none}
   .panel{align-content:center;gap:24px;padding-top:70px;padding-bottom:24px}
@@ -281,6 +289,7 @@ dialog h3{margin-bottom:12px}
       <a href="#pilastri">Chiude. Ordina. Racconta.</a>
       <a href="#collezione">Le miniature</a>
       <a href="#set">La box componibile</a>
+      <a href="#chisiamo">Chi siamo</a>
       <a href="#domande">FAQ</a>
       <a href="#contatti">Contatti</a>
       <a href="#fine">Il manifesto</a>
@@ -465,6 +474,40 @@ dialog h3{margin-bottom:12px}
 </section>
 
 <!-- ============ FAQ ============ -->
+<!-- ============ CHI SIAMO ============ -->
+<section class="wrap team" id="chisiamo" data-accent="var(--fiore)">
+  <div class="team-head">
+    <h2 class="smear">Chi siamo</h2>
+    <p class="lead">Il team dietro CLIPLOCK: ognuna con il suo tappo e il suo colore.</p>
+  </div>
+  <div class="team-grid">
+    <article class="tm" style="--c:var(--sapone)">
+      <!-- IMG_TEAM_GLORIA: ritratto di Gloria sul suo CLIPLOCK -->
+      <img src="img/IMG_TEAM_GLORIA.webp" alt="Gloria, la graphic designer, con un CLIPLOCK azzurro" loading="lazy" width="760" height="1013">
+      <h3>Gloria</h3>
+      <p>Graphic Designer</p>
+    </article>
+    <article class="tm" style="--c:var(--fiore)">
+      <!-- IMG_TEAM_GRETA: ritratto di Greta sul suo CLIPLOCK -->
+      <img src="img/IMG_TEAM_GRETA.webp" alt="Greta, social media manager e content creator, con un CLIPLOCK rosa" loading="lazy" width="760" height="1013">
+      <h3>Greta</h3>
+      <p>Social Media Manager &amp; Content Creator</p>
+    </article>
+    <article class="tm" style="--c:var(--salvia)">
+      <!-- IMG_TEAM_ALICE: ritratto di Alice sul suo CLIPLOCK -->
+      <img src="img/IMG_TEAM_ALICE.webp" alt="Alice, product manager, con un CLIPLOCK verde salvia" loading="lazy" width="760" height="1013">
+      <h3>Alice</h3>
+      <p>Product Manager</p>
+    </article>
+    <article class="tm" style="--c:var(--pasta)">
+      <!-- IMG_TEAM_LUCREZIA: ritratto di Lucrezia sul suo CLIPLOCK -->
+      <img src="img/IMG_TEAM_LUCREZIA.webp" alt="Lucrezia, data analyst, con un CLIPLOCK giallo" loading="lazy" width="760" height="1013">
+      <h3>Lucrezia</h3>
+      <p>Data Analyst</p>
+    </article>
+  </div>
+</section>
+
 <section class="wrap faq" id="domande" data-accent="var(--salvia)">
   <h2 class="smear">FAQ</h2>
   <div>
