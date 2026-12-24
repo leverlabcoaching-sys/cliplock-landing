@@ -23,7 +23,7 @@ Inter Tight (titoli) e Inter (testi), file locali in `fonts/`, licenza SIL OFL.
 | IMG_CIOTOLE | sacchetti per gatto e cane |
 | IMG_CASSETTO_SENZA, IMG_CASSETTO_CON | cassetto con i sacchetti, senza e con CLIPLOCK (anche pilastro "Ordina") |
 | IMG_TEAM_GLORIA, GRETA, ALICE, LUCREZIA | ritratti del team (sezione "Chi siamo") |
-| IMG_PROD_* (14) | foto della sezione Ordina, nell'ordine: Tè, Zucchero, Caffè, Detersivo, Fiori, Cioccolato, Pretzel, Caramelle, Spezie, Pasta, Farina, Cane, Gatto, Noci. Usate intere, con il sacchetto, senza ritagli |
+| IMG_PROD_* (16) | foto della sezione Ordina, nell'ordine: Tea, Sugar, Coffee, Laundry, Flower, Chocolate, Pretzel, Candy, Spice, Fusillo, Flour, Doggy, Kitty, Walnut, Popcorn, Wax. Usate intere, con il sacchetto, senza ritagli |
 | IMG_LOGO_* | logo |
 
 Per sostituire una foto basta salvare il nuovo file con lo stesso nome.

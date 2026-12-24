@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>CLIPLOCK. Non leggi. Vedi.</title>
-<meta name="claude:search" content="Landing page di CLIPLOCK, clip ermetica con tappo versatore e miniatura del contenuto. Pagina scura che si anima con lo scroll, con selettore delle 14 miniature e domande frequenti.">
+<meta name="claude:search" content="Landing page di CLIPLOCK, clip ermetica con tappo versatore e miniatura del contenuto. Pagina scura che si anima con lo scroll, con selettore delle 16 miniature e domande frequenti.">
 <meta name="description" content="La clip ermetica con tappo versatore e la miniatura di quello che c'è dentro.">
 <style>
 /* ---------- Font (file locali) ---------- */
@@ -159,7 +159,7 @@ figcaption{position:absolute;left:14px;bottom:14px;right:14px;width:fit-content;
 
 /* ---------- Collezione ---------- */
 .coll{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,4vw,70px);align-items:center}
-.swatches{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin:34px 0 28px;max-width:640px}
+.swatches{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;margin:34px 0 28px;max-width:700px}
 .sw{text-align:left;font-size:12px;line-height:1.25;color:var(--latte)}
 .sw i{display:grid;place-items:center;aspect-ratio:1;border-radius:10px;background:var(--bg,#fff);margin-bottom:7px;border:2px solid transparent;transition:transform .25s,box-shadow .25s;overflow:hidden}
 .sw i img,.sw i svg{width:100%;height:100%;object-fit:contain;transition:transform .35s cubic-bezier(.3,1.6,.4,1)}
@@ -357,7 +357,7 @@ dialog h3{margin-bottom:12px}
   <div class="drawer-foot">
     <div class="ctas">
       <a class="btn btn-1" href="#collezione">Metti ordine nel cassetto</a>
-      <a class="btn btn-2" href="#collezione" data-all>Vedi le 14 miniature</a>
+      <a class="btn btn-2" href="#collezione" data-all>Vedi le 16 miniature</a>
     </div>
     <p class="support">Zero etichette. Riconoscibile in un secondo dall'alto.</p>
   </div>
@@ -601,20 +601,22 @@ $$("img[data-slot]").forEach(img => {
 
 /* ---------- Le miniature ---------- */
 const P = [
- {n:"Tè",c:"#94AD7E",bg:"#fcfcfc",img:"IMG_PROD_TE",t:"Il profumo delle foglie, fino all'ultima tazza.",d:"Tè, tisane e infusi restano al riparo da aria e umidità, e l'aroma non si disperde. Apri il tappo, dosi direttamente nel filtro e richiudi in un attimo."},
- {n:"Zucchero",c:"#EBD3B0",bg:"#ffffff",img:"IMG_PROD_ZUCCHERO",t:"Precisione pura, zero granelli sparsi.",d:"Addio sacchetti appiccicosi e polvere sul fondo del cassetto. CLIPLOCK sigilla lo zucchero dall'umidità e ti permette di versarlo in modo pulito e controllato."},
- {n:"Caffè",c:"#B98259",bg:"#ffffff",img:"IMG_PROD_CAFFE",t:"Aroma sigillato. Zero aria.",d:"Blocca l'ossidazione di chicchi e macinato mantenendo intatto il profumo fino all'ultima tazzina. Apri il tappo, dosi nella moka o nel filtro senza cucchiaini e richiudi in un attimo."},
- {n:"Detersivo",c:"#A6C8EE",bg:"#ffffff",img:"IMG_PROD_DETERSIVO",t:"Dosi dal tappo, senza polvere in giro.",d:"Per il detersivo in polvere della lavanderia: lo riconosci tra gli altri sacchetti, apri il tappo, dosi e richiudi. Tienilo solo per il detersivo, senza spostarlo poi sugli alimenti."},
- {n:"Fiori",c:"#F3A9AC",bg:"#f8f8f8",img:"IMG_PROD_FIORI",t:"Il terriccio resta nel sacco, il balcone resta pulito.",d:"Per terriccio, concime e semi: il sacco resta chiuso, senza sporcare il terrazzo e senza umidità che rovina il contenuto. Versi la dose giusta nel vaso e richiudi."},
- {n:"Cioccolato",c:"#B07A5E",bg:"#fdfdfd",img:"IMG_PROD_CIOCCOLATO",t:"Profumato e croccante, fino all'ultimo pezzetto.",d:"Scaglie, gocce e cioccolato da cucina restano al riparo dall'aria e conservano aroma e consistenza. Versi quanto serve per la torta e richiudi, senza pellicole o mollette di fortuna."},
+ {n:"Tea",c:"#94AD7E",bg:"#fcfcfc",img:"IMG_PROD_TE",t:"Il profumo delle foglie, fino all'ultima tazza.",d:"Tè, tisane e infusi restano al riparo da aria e umidità, e l'aroma non si disperde. Apri il tappo, dosi direttamente nel filtro e richiudi in un attimo."},
+ {n:"Sugar",c:"#EBD3B0",bg:"#ffffff",img:"IMG_PROD_ZUCCHERO",t:"Precisione pura, zero granelli sparsi.",d:"Addio sacchetti appiccicosi e polvere sul fondo del cassetto. CLIPLOCK sigilla lo zucchero dall'umidità e ti permette di versarlo in modo pulito e controllato."},
+ {n:"Coffee",c:"#B98259",bg:"#ffffff",img:"IMG_PROD_CAFFE",t:"Aroma sigillato. Zero aria.",d:"Blocca l'ossidazione di chicchi e macinato mantenendo intatto il profumo fino all'ultima tazzina. Apri il tappo, dosi nella moka o nel filtro senza cucchiaini e richiudi in un attimo."},
+ {n:"Laundry",c:"#A6C8EE",bg:"#ffffff",img:"IMG_PROD_DETERSIVO",t:"Dosi dal tappo, senza polvere in giro.",d:"Per il detersivo in polvere della lavanderia: lo riconosci tra gli altri sacchetti, apri il tappo, dosi e richiudi. Tienilo solo per il detersivo, senza spostarlo poi sugli alimenti."},
+ {n:"Flower",c:"#F3A9AC",bg:"#f8f8f8",img:"IMG_PROD_FIORI",t:"Il terriccio resta nel sacco, il balcone resta pulito.",d:"Per terriccio, concime e semi: il sacco resta chiuso, senza sporcare il terrazzo e senza umidità che rovina il contenuto. Versi la dose giusta nel vaso e richiudi."},
+ {n:"Chocolate",c:"#B07A5E",bg:"#fdfdfd",img:"IMG_PROD_CIOCCOLATO",t:"Profumato e croccante, fino all'ultimo pezzetto.",d:"Scaglie, gocce e cioccolato da cucina restano al riparo dall'aria e conservano aroma e consistenza. Versi quanto serve per la torta e richiudi, senza pellicole o mollette di fortuna."},
  {n:"Pretzel",c:"#D0843C",bg:"#ffffff",img:"IMG_PROD_PRETZEL",t:"Croccantezza protetta, anche in borsa.",d:"Ideale per gli snack salati da dispensa o da portare fuori casa. La chiusura ermetica salva la fragranza e impedisce al sacchetto di aprirsi nello zaino lasciando briciole ovunque."},
- {n:"Caramelle",c:"#C7B3E8",bg:"#ffffff",img:"IMG_PROD_CARAMELLE",t:"Il sacchetto più facile da trovare.",d:"Mantiene morbide le gommose e croccanti i bonbon, tenendoli al riparo dall'aria. Bello da lasciare anche a vista sul tavolo e pratico da versare senza rovesciare mezzo pacco."},
- {n:"Spezie",c:"#E4572E",bg:"#fefefe",img:"IMG_PROD_SPEZIE",t:"Intensità sigillata, dosi precise.",d:"Peperoncino, paprika e spezie in polvere perdono profumo in fretta a contatto con l'aria. Con CLIPLOCK restano intense e versi il pizzico giusto direttamente sul piatto."},
- {n:"Pasta",c:"#EEC35B",bg:"#fdfdfd",img:"IMG_PROD_PASTA",t:"Fresco, visibile, pronto da versare.",d:"Tiene lontana l'umidità e mantiene la pasta integra nel suo sacchetto originale. Lo riconosci al volo dall'alto e versi la porzione esatta direttamente in pentola, senza spargere nulla sul piano."},
- {n:"Farina",c:"#E6A450",bg:"#ffffff",img:"IMG_PROD_FARINA",t:"L'ingrediente della serata, al primo sguardo.",d:"Perfetto per la farina da impasto, il lievito o gli snack salati a tema. Anche nel cassetto più pieno, sai subito dove mettere le mani quando è ora di accendere il forno."},
- {n:"Cane",h:"Crocchette per cane",c:"#D69A64",bg:"#fcfcfd",img:"IMG_PROD_CANE",t:"Croccanti fino all'ultima ciotola.",d:"Preserva la fragranza delle crocchette e tiene a bada gli odori. Versi la razione nella ciotola senza sporcarti le mani e il sacco resta chiuso anche con un cucciolo in giro."},
- {n:"Gatto",h:"Crocchette per gatto",c:"#B9B3A9",bg:"#f9f9fa",img:"IMG_PROD_GATTO",t:"Freschezza dentro, odori bloccati.",d:"Preserva la croccantezza del cibo secco e isola gli odori all'interno del sacco. Versi la razione nella ciotola senza sporcarti le mani e riconosci il suo sacchetto in un secondo."},
- {n:"Noci",c:"#C9956B",bg:"#fafafa",img:"IMG_PROD_NOCE",t:"Frutta secca sempre croccante.",d:"Noci, mandorle e frutta secca restano croccanti, senza odore di rancido, al riparo da aria e umidità. Versi una manciata e richiudi in un attimo."}
+ {n:"Candy",c:"#C7B3E8",bg:"#ffffff",img:"IMG_PROD_CARAMELLE",t:"Il sacchetto più facile da trovare.",d:"Mantiene morbide le gommose e croccanti i bonbon, tenendoli al riparo dall'aria. Bello da lasciare anche a vista sul tavolo e pratico da versare senza rovesciare mezzo pacco."},
+ {n:"Spice",c:"#E4572E",bg:"#fefefe",img:"IMG_PROD_SPEZIE",t:"Intensità sigillata, dosi precise.",d:"Peperoncino, paprika e spezie in polvere perdono profumo in fretta a contatto con l'aria. Con CLIPLOCK restano intense e versi il pizzico giusto direttamente sul piatto."},
+ {n:"Fusillo",c:"#EEC35B",bg:"#fdfdfd",img:"IMG_PROD_PASTA",t:"Fresco, visibile, pronto da versare.",d:"Tiene lontana l'umidità e mantiene la pasta integra nel suo sacchetto originale. Lo riconosci al volo dall'alto e versi la porzione esatta direttamente in pentola, senza spargere nulla sul piano."},
+ {n:"Flour",c:"#E6A450",bg:"#ffffff",img:"IMG_PROD_FARINA",t:"L'ingrediente della serata, al primo sguardo.",d:"Perfetto per la farina da impasto, il lievito o gli snack salati a tema. Anche nel cassetto più pieno, sai subito dove mettere le mani quando è ora di accendere il forno."},
+ {n:"Doggy",c:"#D69A64",bg:"#fcfcfd",img:"IMG_PROD_CANE",t:"Croccanti fino all'ultima ciotola.",d:"Preserva la fragranza delle crocchette e tiene a bada gli odori. Versi la razione nella ciotola senza sporcarti le mani e il sacco resta chiuso anche con un cucciolo in giro."},
+ {n:"Kitty",c:"#B9B3A9",bg:"#f9f9fa",img:"IMG_PROD_GATTO",t:"Freschezza dentro, odori bloccati.",d:"Preserva la croccantezza del cibo secco e isola gli odori all'interno del sacco. Versi la razione nella ciotola senza sporcarti le mani e riconosci il suo sacchetto in un secondo."},
+ {n:"Walnut",c:"#C9956B",bg:"#fafafa",img:"IMG_PROD_NOCE",t:"Frutta secca sempre croccante.",d:"Noci, mandorle e frutta secca restano croccanti, senza odore di rancido, al riparo da aria e umidità. Versi una manciata e richiudi in un attimo."},
+ {n:"Popcorn",c:"#E0553A",bg:"#fbfbfb",img:"IMG_PROD_POPCORN",t:"Fragranti e scoppiettanti, anche il giorno dopo.",d:"I popcorn restano croccanti e senza odore di stantio, al riparo da aria e umidità. Versi nella ciotola per la serata film e richiudi in un attimo."},
+ {n:"Wax",c:"#E98CA0",bg:"#ffffff",img:"IMG_PROD_WAX",t:"Perline sempre pulite e a portata di mano.",d:"Per la cera in perle o in granuli: il sacchetto resta chiuso, senza polvere e senza perline sparse. Versi la quantità che ti serve nello scaldacera e richiudi."}
 ];
 const thumb = p => `<img src="img/${p.img}.webp" alt="" loading="lazy">`;
 const big = p => {
