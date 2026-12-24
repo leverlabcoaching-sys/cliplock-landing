@@ -15,9 +15,7 @@ Inter Tight (titoli) e Inter (testi), file locali in `fonts/`, licenza SIL OFL.
 | IMG_HERO_CLIPLOCK | composizione "Sigilla · Versa · Conserva", clip con fiore |
 | IMG_PASTA | griglia dei 10 sacchetti, solo molletta |
 | IMG_PASTA_SACCHETTO | griglia dei 10 sacchetti, con sacchetto (sezione "come funziona") |
-| IMG_CAFFE | box componibile (ritaglio) |
-| IMG_PRETZEL, IMG_CROCCHETTE_GATTO | composizione |
-| IMG_PIZZA, IMG_ZUCCHERO, IMG_CARAMELLE, IMG_DETERSIVO | foto dedicate su fondo bianco, solo molletta |
+| IMG_PIZZA, IMG_ZUCCHERO, IMG_CARAMELLE, IMG_DETERSIVO, IMG_PASTA | solo molletta, usate nel manifesto in fondo alla pagina |
 | IMG_VERSARE | lavanderia, la signora che versa il detersivo |
 | IMG_PASTA_TAVOLA | piatto di fusilli |
 | IMG_CHIUDE_CAFFE | caffè chiuso in piedi (pilastro "Chiude") |
@@ -25,7 +23,7 @@ Inter Tight (titoli) e Inter (testi), file locali in `fonts/`, licenza SIL OFL.
 | IMG_CIOTOLE | sacchetti per gatto e cane |
 | IMG_CASSETTO_SENZA, IMG_CASSETTO_CON | cassetto con i sacchetti, senza e con CLIPLOCK (anche pilastro "Ordina") |
 | IMG_TEAM_GLORIA, GRETA, ALICE, LUCREZIA | ritratti del team (sezione "Chi siamo") |
-| IMG_MINI_* | teste delle miniature, per cassetto e tasselli |
+| IMG_PROD_* (14) | foto della sezione Ordina, nell'ordine: Tè, Zucchero, Caffè, Detersivo, Fiori, Cioccolato, Pretzel, Caramelle, Spezie, Pasta, Farina, Cane, Gatto, Noci. Usate intere, con il sacchetto, senza ritagli |
 | IMG_LOGO_* | logo |
 
 Per sostituire una foto basta salvare il nuovo file con lo stesso nome.
